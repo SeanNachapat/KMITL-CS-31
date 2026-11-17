@@ -1,4 +1,4 @@
-package Lab10ab;
+package Lab10ab.Lab10a;
 
 import Lab10ab.pack.*;
 

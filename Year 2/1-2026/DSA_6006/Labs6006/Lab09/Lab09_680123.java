@@ -1,10 +1,14 @@
-package pack;
+
 
 import java.util.ArrayList;
 import java.util.Arrays;
 import java.util.Collections;
 import java.util.List;
 import java.util.PriorityQueue;
+
+import pack.Employee;
+import pack.MyMinHeap_680123;
+import pack.MyPriorityQueue_680123;
 
 public class Lab09_680123 {
     static ArrayList<Integer> least3;

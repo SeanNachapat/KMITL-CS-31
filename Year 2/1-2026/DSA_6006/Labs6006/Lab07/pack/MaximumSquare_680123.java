@@ -74,8 +74,7 @@ public class MaximumSquare_680123 {
                     if (r == 0 || c == 0) {
                         dp[r][c] = 1;
                     } else {
-                        dp[r][c] = 1 + Math.min(dp[r - 1][c],
-                                       Math.min(dp[r][c - 1], dp[r - 1][c - 1]));
+                        dp[r][c] = 1 + Math.min(dp[r - 1][c], Math.min(dp[r][c - 1], dp[r - 1][c - 1]));
                     }
                     maxSide = Math.max(maxSide, dp[r][c]);
                 }

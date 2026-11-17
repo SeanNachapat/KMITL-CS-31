@@ -35,7 +35,9 @@ public class Lab07_680123 {
                 { 0, 0, 0, 0 },
                 { 0, 1, 0, 0 },
                 { 0, 0, 0, 1 },
-                { 1, 0, 0, 0 }
+                { 1
+                    
+                    , 0, 0, 0 }
         };
         GridPaths_680123 sol = new GridPaths_680123();
         System.out.println("number of paths: " + sol.numberOfPaths(grid));
